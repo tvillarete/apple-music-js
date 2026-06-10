@@ -6,6 +6,10 @@ Connect with me on [LinkedIn](https://linkedin.com/in/tvillarete)! I'll be gradu
 
 # How far can JavaScript take us?
 
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 Turns out, pretty dang far. This web app was my attempt at mimicking Apple's iOS music app, and I think I've come pretty close! 
 
 Check out a live demo [here](http://tannerv.com/music)
